@@ -1,0 +1,2 @@
+metric,value
+roc_auc_in_sample_with_random_intercepts,0.999865338001616

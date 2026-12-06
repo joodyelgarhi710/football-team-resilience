@@ -1,0 +1,8 @@
+term,coef_mean
+Intercept,-0.6003972650244718
+delta_centroid_z,0.7123266603835544
+delta_compactness_z,-0.1461652443432268
+delta_pressures_z,0.2666165235386214
+delta_pass_success_z,0.32926172299432377
+goal_differential_z,-1.9571839622514935
+time_remaining_z,3.181751270210783
