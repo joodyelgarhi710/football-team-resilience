@@ -65,10 +65,11 @@ analysis/
   10_glmm_grouped_cv.ipynb              # GLMM evaluated with GroupKFold by match
   team_resilience_summary_v6_timefixed.csv        # engineered dataset (men's matches)
   team_resilience_summary_v6_timefixed_women.csv  # engineered dataset (incl. women's matches)
-  *.json                                # raw StatsBomb event data (137 match files)
   *.csv, *.png, *.txt, glmm_results*/   # all model outputs (reports, confusion matrices, ROC curves, ...)
 results/
   roc_curve_*.png, glmm_summary_*.txt
+data/
+  statsbomb_data_part1-4.zip            # raw StatsBomb event data (137 match files, zipped)
 ```
 
 ## How to run
@@ -78,7 +79,9 @@ pip install -r requirements.txt
 jupyter notebook analysis/
 ```
 
-All raw StatsBomb event files, the engineered datasets and every model output are included, so all notebooks run directly from the `analysis/` folder.
+The engineered datasets and every model output are included, so notebooks **02–10 run directly** from the `analysis/` folder.
+
+To re-run the feature engineering (notebooks 00–01), unzip the four files in `data/` into the `analysis/` folder. They contain the raw StatsBomb event data for all 137 matches as JSON files.
 
 ## Tech stack
 
