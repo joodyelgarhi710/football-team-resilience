@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+jupyter
+statsbombpy  # only needed to download the raw StatsBomb event data

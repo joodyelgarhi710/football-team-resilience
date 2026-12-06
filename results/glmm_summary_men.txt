@@ -1,0 +1,15 @@
+                    Binomial Mixed GLM Results
+===================================================================
+                     Type Post. Mean Post. SD   SD  SD (LB) SD (UB)
+-------------------------------------------------------------------
+Intercept               M     0.1205   0.3655                      
+delta_centroid_z        M    -0.4730   0.3617                      
+delta_compactness_z     M     1.1620   0.3844                      
+delta_pressures_z       M    -1.1505   0.4803                      
+delta_pass_success_z    M    -0.6324   0.3777                      
+goal_differential_z     M    -0.7484   0.3324                      
+time_remaining_z        M     4.2355   0.4036                      
+match                   V     1.4735   0.1133 4.365   3.480   5.474
+===================================================================
+Parameter types are mean structure (M) and variance structure (V)
+Variance parameters are modeled as log standard deviations
